@@ -1,0 +1,6 @@
+{
+  "name": "Neon Coastline McLaren Racing",
+  "description": "Inspect a carbon-fiber McLaren P1 GTR with active aero, dihedral doors, and glowing ceramic brakes, then race it at golden hour along a neon-lit coastal cliff highway.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
